@@ -52,6 +52,10 @@ namespace ScavengerOfPharloom.Helpers
 
                     // Slab
                     "slab_pot_basic",
+
+                    // Sea of Sorrow
+                    "barnacle_shell_net_break",
+                    "barnacle_brk_barrel_"
                 };
 
                 if (shardObjects.Any(x => __instance.gameObject.name.Contains(x)))

@@ -27,7 +27,7 @@
     <RepositoryUrl>https://github.com/danielstegink/Silksong.DanielSteginkUtils</RepositoryUrl>
   </PropertyGroup>
   <ItemGroup>
-    <Content Include="..\languages\en.json" Link="en.json" />
+    <Content Include="..\languages\en.json" Link="Deployment\Languages\en.json" />
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="BepInEx.Analyzers" Version="1.0.8" PrivateAssets="all" />
@@ -40,11 +40,14 @@
     <PackageReference Include="Silksong.GameLibs" Version="*-*" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
-    <None Include="../README.md" Pack="True" PackagePath="README.md" />
-    <None Include="../thunderstore/icon.png" Pack="True" PackagePath="icon.png" />
-    <None Include="..\CHANGELOG.md" Link="CHANGELOG.md" />
-    <None Include="..\Directory.Build.props" Link="Directory.Build.props" />
-    <None Include="..\thunderstore\thunderstore.toml" Link="thunderstore.toml" />
+    <None Include="../README.md" Pack="True" PackagePath="README.md" Link="Deployment\README.md" />
+    <None Include="../thunderstore/icon.png" Pack="True" PackagePath="icon.png" Link="Deployment\icon.png" />
+    <None Include="..\CHANGELOG.md" Link="Deployment\CHANGELOG.md" />
+    <None Include="..\Directory.Build.props" Link="Deployment\Directory.Build.props" />
+    <None Include="..\thunderstore\thunderstore.toml" Link="Deployment\thunderstore.toml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Deployment\Languages\" />
   </ItemGroup>
   <Target Name="CopyAndPackageMod" AfterTargets="PostBuildEvent">
     <ItemGroup>
