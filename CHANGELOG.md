@@ -1,4 +1,7 @@
 # Changelog
+## 3.1.0
+- Infrastructure updates
+
 ## 3.0.0
 - Expanded to include pots and baskets found in Sea of Sorrow
 
